@@ -122,6 +122,7 @@ else y = TREE-MINIMUM(z.right)		#查找结点y，它是z的后继
 	y.left = z.left
 	y.left.p = y
 ```
+
 ##2、红黑树
 **红黑树**是一棵*二叉搜索树*。每个结点增加一个存储位来表示结点的颜色，RED或BLACK.
 树中结点有五个属性：color, key, left, right和p
