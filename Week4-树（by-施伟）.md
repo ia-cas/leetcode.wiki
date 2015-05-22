@@ -1,4 +1,4 @@
-#Tree
+#[Tree](https://www.zybuluo.com/shiweiba/note/95920)
 * 二叉搜索树
 * 红黑树
 * B树
